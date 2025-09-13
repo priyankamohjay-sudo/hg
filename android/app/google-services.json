@@ -1,0 +1,55 @@
+{
+  "project_info": {
+    "project_number": "139812309215",
+    "project_id": "skillme-e2dd0",
+    "storage_bucket": "skillme-e2dd0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:139812309215:android:e556de3b0a40415891416a",
+        "android_client_info": {
+          "package_name": "com.skill.my"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "139812309215-1dm8seo3vi3p5ore0t9fkdh2toagakjf.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.skill.my",
+            "certificate_hash": "df2ac474329a6b9597299bf740238f4ede6738ef"
+          }
+        },
+        {
+          "client_id": "139812309215-neh0m6f9nmgj58cv3mtmt3406jk7pdl3.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.skill.my",
+            "certificate_hash": "8dfa8cbbfac9d9b660178a4d66a115570c699380"
+          }
+        },
+        {
+          "client_id": "139812309215-oaeaeb4bb51n4223gomf9mfj13mss99v.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCC94d9fmqoIriPTOb3yHSLEUgyOoVfiM0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "139812309215-oaeaeb4bb51n4223gomf9mfj13mss99v.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
